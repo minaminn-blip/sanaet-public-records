@@ -20,6 +20,38 @@ The stronger accountability question is:
 | Qiita: `SANAE TOKEN（Solana）のオンチェーン分析` | 2026-03-03 | Lists `7WFJ...` among top holders at `18,696,989` SANAET after initial distribution/liquidity activity. | It classifies `7WFJ...` as a general holder in the visible table, not as the later-confirmed pool creator. |
 | Togetter thread `2670406` | 2026-03-03 | Archives community analysis identifying distributor flows, including `7WFJ...` receiving `100,000,000` SANAET. | It is an archive of social posts and should be treated as secondary unless linked posts/screenshots are independently preserved. |
 
+## X Prior Art: External Wallet Cluster
+
+Follow-up X searches show that several external-wallet leads were already being discussed publicly in late February and March 2026. This packet should not claim first discovery of the `5by5...`, `7bPF...`, `43tmb...`, or `AQm8...` cluster.
+
+| X source | Date | Wallet(s) mentioned | What it contributes | Caveat |
+| --- | --- | --- | --- | --- |
+| `@one_wan_inu` | 2026-02-28 | `5by5...`, `43tmb...` | Described a transfer chain from `5by5...` to `43tmb...` and further addresses, with Solscan transaction links. | Needs screenshot/URL archive. Treat as prior wallet tracing, not identity proof. |
+| `@NNNS_GGGS_NNNS` | 2026-03-03 | `7bPFysd...`, `5by5...` | Discussed `7bPF...` in the context of `5by5...` activity and questioned identity/timing relative to official denials. | No media/transaction links reported in the Grok summary. Needs direct capture. |
+| `@doramikan_ldoe` | 2026-03-04 | `7bPFysd...`, `43tmb...` | Posted screenshots and Solscan transaction links indicating sell proceeds/funds sent to `7bPF...` and `43tmb...`. | High-value prior-art item; archive screenshots and tx links before relying on it. |
+| `@onchain_det` | 2026-03-11 | `AQm8...`, `5by5...` | Posted timing/activity references for external contributor wallets. | Grok summary reports no media/tx links. Needs direct capture and context. |
+| `@9waCwAtgEx19897` | 2026-05-18 to 2026-06-02 | `7WFJ...` | Repeatedly discussed `7WFJ...` as a derived/distributor/ecosystem wallet and questioned trading/movement claims. Some posts included screenshots. | Useful as later public controversy context. Some interpretation may conflate liquidity creation with selling. |
+
+No substantive exact-string hits were reported for `BUC9YgD...` or `54UPBsd...` in the targeted Grok/X search. That makes the `AQm8... -> BUC9... -> relay -> Binance-labeled 5tzFki...` path a stronger candidate for added contribution, pending direct archive/search confirmation.
+
+## Novelty / Contribution After X Search
+
+The current contribution is best framed as synthesis and correction, not first discovery of every wallet.
+
+Already public or partially public:
+
+- `7WFJ...` was discussed in March 2026 public analyses and later X posts.
+- `5by5...`, `7bPF...`, `43tmb...`, and `AQm8...` had public X discussion.
+- External contributor wallet selling/insider allegations were already part of Japanese X discourse.
+
+Added or clarified by this packet:
+
+- `7WFJ...` is better interpreted as launch liquidity infrastructure, not simply a seller wallet.
+- The launch setup included LP locking, RFK burn, and disabled CPMM creator fees, which weaken a simple rug-pull theory.
+- The two huni-identified wallets, `3fh5...` and `7Ce...`, received allocations, but this screen did not find SANAET sales by those owner addresses.
+- `AQm8...` proceeds/remnants route through `BUC9...`, and follow-on value reaches a Binance-labeled `5tzFki...` endpoint.
+- The overall public-interest question is disclosure and accountability, not a proven operator rug.
+
 ## Important Correction To Earlier Public Interpretation
 
 Some early public analyses described `7WFJ...` transactions such as:

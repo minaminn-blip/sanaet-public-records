@@ -13,7 +13,7 @@ This packet does not allege fraud, criminality, official authorization, or a pro
 - `BRIEF.md`: public-facing summary.
 - `EVIDENCE_TABLE.md`: key records, transactions, sources, and caveats.
 - `PUBLIC_CLAIMS_ARCHIVE.md`: public claims/reporting mapped against public records.
-- `PRIOR_PUBLIC_ANALYSES.md`: earlier public wallet analyses and the corrected interpretation of `7WFJ...`.
+- `PRIOR_PUBLIC_ANALYSES.md`: earlier public wallet analyses, X prior art, and the corrected interpretation of `7WFJ...`.
 - `MATSUI_WALLET_LIST_CAPTURE.md`: summary of the manually verified Matsui X wallet-list capture.
 - `MATSUI_MAR21_STATEMENT.md`: summary of Matsui's later statement about neu's role and external KOL wallets.
 - `HUNI_CRYPTO_STATEMENT.md`: summary of the referenced statement disputing insider-trading allegations and identifying two external KOL wallets.

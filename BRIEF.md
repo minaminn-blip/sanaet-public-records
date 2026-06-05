@@ -30,6 +30,18 @@ Public market APIs show the token had real market activity:
 
 Public reporting shows that compensation and a verification committee were promised after the controversy. A later reported buyback price of `$0.01331` appears directionally plausible against public minute-candle VWAP estimates. This packet did not find public evidence that compensation was completed or that a verification committee published findings addressing the on-chain operational facts.
 
+## Prior Public Work
+
+This packet does not claim first discovery of all relevant wallets. Japanese X users and on-chain analysts had already discussed `7WFJ...`, `5by5...`, `7bPF...`, `43tmb...`, and `AQm8...`.
+
+The added value here is narrower:
+
+- correcting `7WFJ...` from a suspected seller/cash-out wallet to launch liquidity infrastructure;
+- documenting the anti-rug architecture around locked LP, burned RFK, and disabled creator fees;
+- separating operator/derived wallets from unlocked external KOL allocations;
+- summarizing the `3fh5...` / `7Ce...` no-sale-found screen;
+- adding the `AQm8... -> BUC9... -> Binance-labeled 5tzFki...` follow-on path as an unresolved proceeds question.
+
 ## What This Does Not Prove
 
 This packet does not prove:

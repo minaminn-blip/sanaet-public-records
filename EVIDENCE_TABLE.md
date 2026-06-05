@@ -47,4 +47,5 @@
 | Item | Evidence | Caveat |
 | --- | --- | --- |
 | `7WFJ...` was publicly flagged before this packet. | March 2026 public commentary and community analysis identified `7WFJ...` as receiving `100M` SANAET and appearing in SANAET-related wallet lists. | Some early analyses appear to have misclassified Raydium liquidity-add transactions as cash-out sales. |
+| The external-wallet cluster was partly public before this packet. | X posts reportedly discussed `5by5...`, `7bPF...`, `43tmb...`, and `AQm8...` in late February/March 2026, including some screenshots and Solscan links. See `PRIOR_PUBLIC_ANALYSES.md`. | This packet should be framed as synthesis/correction plus added `BUC9...`/Binance-endpoint tracing, not as first discovery of those wallets. |
 | Ken Matsui / neu published operator wallet categories. | Manual capture of the original March 3 X post shows `75Tp...` under distributor wallet and `7WFJ...` under derived wallets moved from the distributor. | Preserve the PDF/screenshot because X availability can change. |
