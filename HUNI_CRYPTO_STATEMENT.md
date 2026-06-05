@@ -45,9 +45,11 @@ This materially reframes the "insider selling" lane:
 - The external KOL wallets had no sale restrictions according to Matsui's March 3 post.
 - The `huni_crypto` statement identifies two external KOL wallets that were publicly accused.
 
-The next on-chain task is therefore:
+The next on-chain task was therefore:
 
 > Analyze `3fh5...` and `7Ce...` for receipt, sale timing, profit/loss, and whether their trades occurred before/after public information was available.
+
+The compact public result is now summarized in `EXTERNAL_KOL_WALLET_SCREEN.md`: both wallets received SANAET allocations, but the current screen did not find SANAET sales by those owner addresses. This should still be treated as a screen, not a final exhaustive proof that no sale ever occurred through another path.
 
 ## Publication-Safe Framing
 
@@ -60,4 +62,3 @@ Avoid:
 > huni_crypto admitted insider trading.
 
 The statement denies that allegation.
-

@@ -17,6 +17,7 @@ This packet does not allege fraud, criminality, official authorization, or a pro
 - `MATSUI_WALLET_LIST_CAPTURE.md`: summary of the manually verified Matsui X wallet-list capture.
 - `MATSUI_MAR21_STATEMENT.md`: summary of Matsui's later statement about neu's role and external KOL wallets.
 - `HUNI_CRYPTO_STATEMENT.md`: summary of the referenced statement disputing insider-trading allegations and identifying two external KOL wallets.
+- `EXTERNAL_KOL_WALLET_SCREEN.md`: compact category `③` external contributor wallet screen.
 - `MARKET_IMPACT.md`: saved market-impact snapshot from public APIs.
 - `OPEN_QUESTIONS.md`: questions for reporters, researchers, NoBorder, neu, Raydium, and regulators.
 - `SOURCES.md`: public URLs and transaction references.

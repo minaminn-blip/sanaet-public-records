@@ -39,8 +39,8 @@
 
 ## External KOL Wallets
 
-1. Which category `③` external contributor wallets sold SANAET, and when?
-2. How much did each external KOL wallet receive, sell, and retain?
-3. Were any external KOL wallets funded by common sources or linked to project operators?
-4. Did the two `huni_crypto`-identified wallets, `3fh5...` and `7Ce...`, sell materially, and what was their approximate realized profit/loss?
-5. Did compensation or verification materials address unlocked external KOL allocations?
+1. Did compensation or verification materials address unlocked external KOL allocations?
+2. Who controlled the unlisted coordination/proceeds wallets around listed category `③` wallets, including `7bPF...`, `43tmb...`, `BUC9...`, and `54UP...`?
+3. Were buyers told before or during launch that category `③` external contributors had no sale restrictions?
+4. Can the `3fh5...` and `7Ce...` no-sale finding be reproduced with a raw transaction appendix suitable for publication?
+5. Did any category `③` proceeds path reach an identifiable exchange endpoint, and if so, was that reviewed by the promised verification process?
