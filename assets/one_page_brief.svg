@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="620" viewBox="0 0 1060 620" role="img" aria-label="SANAET One-Page Visual Brief">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2933" />
+  </marker>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
+  </style>
+</defs>
+<rect width="1060" height="620" fill="#ffffff" />
+<text x="32" y="44" font-size="24" font-weight="800" fill="#1f2933">SANAET One-Page Visual Brief</text>
+<text x="32" y="76" font-size="14" font-weight="400" fill="#52616b">What is supported, what is unresolved, and why the story matters.</text>
+<rect x="45" y="120" width="300" height="130" rx="8" fill="#f0fdf4" stroke="#3a7d44" />
+<text x="61" y="148" font-size="15" font-weight="700" fill="#3a7d44">Supported</text>
+<text x="61" y="178" font-size="13" font-weight="400" fill="#52616b">Organized launch infrastructure;</text>
+<text x="61" y="195" font-size="13" font-weight="400" fill="#52616b">Bybit-labeled funding path;</text>
+<text x="61" y="212" font-size="13" font-weight="400" fill="#52616b">Raydium liquidity; LP lock; RFK</text>
+<text x="61" y="229" font-size="13" font-weight="400" fill="#52616b">burn; disabled creator fees;</text>
+<text x="61" y="246" font-size="13" font-weight="400" fill="#52616b">external KOL sales/routing.</text>
+<rect x="380" y="120" width="300" height="130" rx="8" fill="#fffbeb" stroke="#f4a261" />
+<text x="396" y="148" font-size="15" font-weight="700" fill="#f4a261">Unresolved</text>
+<text x="396" y="178" font-size="13" font-weight="400" fill="#52616b">Who controlled 7WFJ, 7bPF, BUC9,</text>
+<text x="396" y="195" font-size="13" font-weight="400" fill="#52616b">and exchange deposit accounts;</text>
+<text x="396" y="212" font-size="13" font-weight="400" fill="#52616b">whether buyers were adequately</text>
+<text x="396" y="229" font-size="13" font-weight="400" fill="#52616b">informed; whether compensation was</text>
+<text x="396" y="246" font-size="13" font-weight="400" fill="#52616b">completed.</text>
+<rect x="715" y="120" width="300" height="130" rx="8" fill="#fef2f2" stroke="#d1495b" />
+<text x="731" y="148" font-size="15" font-weight="700" fill="#d1495b">Not Proven</text>
+<text x="731" y="178" font-size="13" font-weight="400" fill="#52616b">Takaichi involvement; illegality;</text>
+<text x="731" y="195" font-size="13" font-weight="400" fill="#52616b">operator-side dumping; simple LP</text>
+<text x="731" y="212" font-size="13" font-weight="400" fill="#52616b">rug; Bybit/Binance customer</text>
+<text x="731" y="229" font-size="13" font-weight="400" fill="#52616b">identity.</text>
+<rect x="45" y="310" width="455" height="140" rx="8" fill="#f8fafc" stroke="#1f77b4" />
+<text x="61" y="338" font-size="15" font-weight="700" fill="#1f77b4">Core Flow</text>
+<text x="61" y="368" font-size="13" font-weight="400" fill="#52616b">iGdFc/Bybit-labeled -&gt; CNw -&gt; 7WFJ</text>
+<text x="61" y="385" font-size="13" font-weight="400" fill="#52616b">-&gt; Raydium LP lock + RFK burn.</text>
+<text x="61" y="402" font-size="13" font-weight="400" fill="#52616b">This is launch infrastructure, not</text>
+<text x="61" y="419" font-size="13" font-weight="400" fill="#52616b">a clean cash-out path.</text>
+<rect x="560" y="310" width="455" height="140" rx="8" fill="#f8fafc" stroke="#2a9d8f" />
+<text x="576" y="338" font-size="15" font-weight="700" fill="#2a9d8f">External KOL Flow</text>
+<text x="576" y="368" font-size="13" font-weight="400" fill="#52616b">5by5 sold with 7bPF coordination.</text>
+<text x="576" y="385" font-size="13" font-weight="400" fill="#52616b">AQm8 routed allocation through</text>
+<text x="576" y="402" font-size="13" font-weight="400" fill="#52616b">BUC9 and toward Binance-labeled</text>
+<text x="576" y="419" font-size="13" font-weight="400" fill="#52616b">5tzFki.</text>
+<text x="60" y="515" font-size="18" font-weight="800" fill="#1f2933">Best framing: public records raise disclosure and accountability questions. They do not prove fraud,</text>
+<text x="60" y="539" font-size="18" font-weight="800" fill="#1f2933">criminality, Takaichi involvement, or a rug pull.</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="460" viewBox="0 0 1060 460" role="img" aria-label="SANAET Launch Funding And Liquidity Flow">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2933" />
+  </marker>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
+  </style>
+</defs>
+<rect width="1060" height="460" fill="#ffffff" />
+<text x="32" y="44" font-size="24" font-weight="800" fill="#1f2933">SANAET Launch Funding And Liquidity Flow</text>
+<text x="32" y="76" font-size="14" font-weight="400" fill="#52616b">Confirmed on-chain path for launch liquidity. Exchange labels do not identify the customer.</text>
+<rect x="40" y="130" width="190" height="110" rx="8" fill="#f8fafc" stroke="#1f77b4" />
+<text x="56" y="158" font-size="15" font-weight="700" fill="#1f77b4">Bybit-labeled wallet</text>
+<text x="56" y="188" font-size="13" font-weight="400" fill="#52616b">iGdFc...</text>
+<text x="56" y="205" font-size="13" font-weight="400" fill="#52616b">Public Solscan label:</text>
+<text x="56" y="222" font-size="13" font-weight="400" fill="#52616b">Bybit Wallet 10</text>
+<rect x="285" y="130" width="190" height="110" rx="8" fill="#f8fafc" stroke="#2a9d8f" />
+<text x="301" y="158" font-size="15" font-weight="700" fill="#2a9d8f">Routing wallet</text>
+<text x="301" y="188" font-size="13" font-weight="400" fill="#52616b">CNw...</text>
+<text x="301" y="205" font-size="13" font-weight="400" fill="#52616b">Received about 801 SOL</text>
+<text x="301" y="222" font-size="13" font-weight="400" fill="#52616b">Sent about 800 SOL</text>
+<rect x="530" y="130" width="210" height="110" rx="8" fill="#f8fafc" stroke="#f4a261" />
+<text x="546" y="158" font-size="15" font-weight="700" fill="#f4a261">Launch operations</text>
+<text x="546" y="188" font-size="13" font-weight="400" fill="#52616b">7WFJ...</text>
+<text x="546" y="205" font-size="13" font-weight="400" fill="#52616b">Received 100M SANAET</text>
+<text x="546" y="222" font-size="13" font-weight="400" fill="#52616b">Received about 800 SOL</text>
+<rect x="795" y="130" width="210" height="110" rx="8" fill="#f8fafc" stroke="#3a7d44" />
+<text x="811" y="158" font-size="15" font-weight="700" fill="#3a7d44">Raydium CPMM pool</text>
+<text x="811" y="188" font-size="13" font-weight="400" fill="#52616b">80M SANAET + 640 wSOL</text>
+<text x="811" y="205" font-size="13" font-weight="400" fill="#52616b">LP minted, then locked</text>
+<line x1="230" y1="185" x2="285" y2="185" stroke="#1f77b4" stroke-width="3" marker-end="url(#arrow)" />
+<text x="213.5" y="177.0" font-size="12" font-weight="700" fill="#1f77b4">SOL</text>
+<line x1="475" y1="185" x2="530" y2="185" stroke="#2a9d8f" stroke-width="3" marker-end="url(#arrow)" />
+<text x="458.5" y="177.0" font-size="12" font-weight="700" fill="#2a9d8f">SOL</text>
+<line x1="740" y1="185" x2="795" y2="185" stroke="#f4a261" stroke-width="3" marker-end="url(#arrow)" />
+<text x="723.5" y="177.0" font-size="12" font-weight="700" fill="#f4a261">liquidity</text>
+<rect x="530" y="300" width="210" height="110" rx="8" fill="#f8fafc" stroke="#3a7d44" />
+<text x="546" y="328" font-size="15" font-weight="700" fill="#3a7d44">LP lock</text>
+<text x="546" y="358" font-size="13" font-weight="400" fill="#52616b">LP tokens transferred to Raydium</text>
+<text x="546" y="375" font-size="13" font-weight="400" fill="#52616b">Lock CPMM authority.</text>
+<rect x="795" y="300" width="210" height="110" rx="8" fill="#f8fafc" stroke="#6d597a" />
+<text x="811" y="328" font-size="15" font-weight="700" fill="#6d597a">RFK + fees</text>
+<text x="811" y="358" font-size="13" font-weight="400" fill="#52616b">Raydium Fee Key burned. CPMM</text>
+<text x="811" y="375" font-size="13" font-weight="400" fill="#52616b">creator fees decoded as disabled.</text>
+<line x1="635" y1="240" x2="635" y2="300" stroke="#3a7d44" stroke-width="3" marker-end="url(#arrow)" />
+<text x="591.0" y="262.0" font-size="12" font-weight="700" fill="#3a7d44">LP</text>
+<line x1="740" y1="355" x2="795" y2="355" stroke="#6d597a" stroke-width="3" marker-end="url(#arrow)" />
+<text x="723.5" y="347.0" font-size="12" font-weight="700" fill="#6d597a">fee key</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="520" viewBox="0 0 1060 520" role="img" aria-label="Claim Status Matrix">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2933" />
+  </marker>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
+  </style>
+</defs>
+<rect width="1060" height="520" fill="#ffffff" />
+<text x="32" y="44" font-size="24" font-weight="800" fill="#1f2933">Claim Status Matrix</text>
+<text x="32" y="76" font-size="14" font-weight="400" fill="#52616b">A compact map of what the packet can and cannot safely claim.</text>
+<rect x="70" y="115" width="920" height="360" rx="8" fill="#f8fafc" stroke="#d9e2ec" />
+<text x="94" y="149" font-size="15" font-weight="700" fill="#1f2933">Claim / question</text>
+<text x="640" y="149" font-size="15" font-weight="700" fill="#1f2933">Current posture</text>
+<text x="94" y="180" font-size="14" font-weight="400" fill="#1f2933">Token existed/traded</text>
+<rect x="635" y="160" width="290" height="28" rx="14" fill="#3a7d44" opacity="0.14" stroke="#3a7d44" />
+<text x="655" y="180" font-size="13" font-weight="700" fill="#3a7d44">Supported</text>
+<line x1="70" y1="194" x2="990" y2="194" stroke="#d9e2ec" />
+<text x="94" y="216" font-size="14" font-weight="400" fill="#1f2933">Takaichi involvement</text>
+<rect x="635" y="196" width="290" height="28" rx="14" fill="#f2cc8f" opacity="0.14" stroke="#f2cc8f" />
+<text x="655" y="216" font-size="13" font-weight="700" fill="#f2cc8f">Unresolved</text>
+<line x1="70" y1="230" x2="990" y2="230" stroke="#d9e2ec" />
+<text x="94" y="252" font-size="14" font-weight="400" fill="#1f2933">No simple LP rug</text>
+<rect x="635" y="232" width="290" height="28" rx="14" fill="#3a7d44" opacity="0.14" stroke="#3a7d44" />
+<text x="655" y="252" font-size="13" font-weight="700" fill="#3a7d44">Supported against rug theory</text>
+<line x1="70" y1="266" x2="990" y2="266" stroke="#d9e2ec" />
+<text x="94" y="288" font-size="14" font-weight="400" fill="#1f2933">Operator-side dumping</text>
+<rect x="635" y="268" width="290" height="28" rx="14" fill="#f2cc8f" opacity="0.14" stroke="#f2cc8f" />
+<text x="655" y="288" font-size="13" font-weight="700" fill="#f2cc8f">Not shown</text>
+<line x1="70" y1="302" x2="990" y2="302" stroke="#d9e2ec" />
+<text x="94" y="324" font-size="14" font-weight="400" fill="#1f2933">External KOL sales/routing</text>
+<rect x="635" y="304" width="290" height="28" rx="14" fill="#3a7d44" opacity="0.14" stroke="#3a7d44" />
+<text x="655" y="324" font-size="13" font-weight="700" fill="#3a7d44">Supported</text>
+<line x1="70" y1="338" x2="990" y2="338" stroke="#d9e2ec" />
+<text x="94" y="360" font-size="14" font-weight="400" fill="#1f2933">BUC9 -&gt; Binance endpoint</text>
+<rect x="635" y="340" width="290" height="28" rx="14" fill="#3a7d44" opacity="0.14" stroke="#3a7d44" />
+<text x="655" y="360" font-size="13" font-weight="700" fill="#3a7d44">Supported as endpoint</text>
+<line x1="70" y1="374" x2="990" y2="374" stroke="#d9e2ec" />
+<text x="94" y="396" font-size="14" font-weight="400" fill="#1f2933">May 27 protocol burn</text>
+<rect x="635" y="376" width="290" height="28" rx="14" fill="#d1495b" opacity="0.14" stroke="#d1495b" />
+<text x="655" y="396" font-size="13" font-weight="700" fill="#d1495b">Contradicted</text>
+<line x1="70" y1="410" x2="990" y2="410" stroke="#d9e2ec" />
+<text x="94" y="432" font-size="14" font-weight="400" fill="#1f2933">Compensation execution</text>
+<rect x="635" y="412" width="290" height="28" rx="14" fill="#f2cc8f" opacity="0.14" stroke="#f2cc8f" />
+<text x="655" y="432" font-size="13" font-weight="700" fill="#f2cc8f">Unverified</text>
+<line x1="70" y1="446" x2="990" y2="446" stroke="#d9e2ec" />
+<text x="94" y="468" font-size="14" font-weight="400" fill="#1f2933">Illegality</text>
+<rect x="635" y="448" width="290" height="28" rx="14" fill="#f2cc8f" opacity="0.14" stroke="#f2cc8f" />
+<text x="655" y="468" font-size="13" font-weight="700" fill="#f2cc8f">Unresolved/legal</text>
+</svg>

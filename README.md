@@ -11,6 +11,10 @@ This packet does not allege fraud, criminality, official authorization, or a pro
 ## Files
 
 - `BRIEF.md`: public-facing summary.
+- `VISUAL_BRIEF.md`: one-page visual brief.
+- `VISUAL_SUMMARY.md`: visual walkthrough of launch funding, KOL wallets, claims, market impact, and timeline.
+- `VISUAL_SUMMARY.ja.md`: Japanese visual summary.
+- `dashboard.html`: dependency-free local dashboard for the visual packet.
 - `EVIDENCE_TABLE.md`: key records, transactions, sources, and caveats.
 - `PUBLIC_CLAIMS_ARCHIVE.md`: public claims/reporting mapped against public records.
 - `PRIOR_PUBLIC_ANALYSES.md`: earlier public wallet analyses, X prior art, and the corrected interpretation of `7WFJ...`.
@@ -31,6 +35,7 @@ The scripts use public APIs and require no API keys:
 python3 scripts/decode_raydium_cpmm_pool.py
 python3 scripts/fetch_market_impact.py
 python3 scripts/estimate_compensation_vwap.py
+python3 scripts/generate_visual_assets.py
 ```
 
 Outputs are point-in-time and should be refreshed before publication.

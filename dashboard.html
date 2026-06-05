@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SANAET Public Records Dashboard</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1f2933;
+      --muted: #52616b;
+      --line: #d9e2ec;
+      --bg: #ffffff;
+      --panel: #f8fafc;
+      --blue: #1f77b4;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+    }
+    header {
+      padding: 28px 32px 18px;
+      border-bottom: 1px solid var(--line);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      letter-spacing: 0;
+    }
+    p {
+      color: var(--muted);
+      line-height: 1.5;
+      max-width: 980px;
+    }
+    main {
+      padding: 24px 32px 40px;
+      max-width: 1180px;
+      margin: 0 auto;
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    input[type="radio"] {
+      position: absolute;
+      opacity: 0;
+    }
+    label {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 9px 12px;
+      cursor: pointer;
+      background: var(--panel);
+      font-weight: 650;
+    }
+    input:checked + label {
+      background: var(--blue);
+      color: white;
+      border-color: var(--blue);
+    }
+    .panel {
+      display: none;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 18px;
+      background: white;
+    }
+    .panel img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+    body:has(#tab-brief:checked) #brief,
+    body:has(#tab-launch:checked) #launch,
+    body:has(#tab-kol:checked) #kol,
+    body:has(#tab-claims:checked) #claims,
+    body:has(#tab-market:checked) #market,
+    body:has(#tab-timeline:checked) #timeline {
+      display: block;
+    }
+    .links {
+      margin-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .links a {
+      color: var(--blue);
+      text-decoration: none;
+      border-bottom: 1px solid currentColor;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>SANAET Public Records Dashboard</h1>
+    <p>Static, dependency-free dashboard for the public evidence packet. The visuals are generated from <code>scripts/generate_visual_assets.py</code> and summarize supported facts, unresolved questions, and wording guardrails.</p>
+  </header>
+  <main>
+    <div class="tabs">
+      <input id="tab-brief" type="radio" name="tab" checked><label for="tab-brief">One-page brief</label>
+      <input id="tab-launch" type="radio" name="tab"><label for="tab-launch">Launch funding</label>
+      <input id="tab-kol" type="radio" name="tab"><label for="tab-kol">External KOL wallets</label>
+      <input id="tab-claims" type="radio" name="tab"><label for="tab-claims">Claim matrix</label>
+      <input id="tab-market" type="radio" name="tab"><label for="tab-market">Market impact</label>
+      <input id="tab-timeline" type="radio" name="tab"><label for="tab-timeline">Timeline</label>
+    </div>
+    <section id="brief" class="panel">
+      <img src="assets/one_page_brief.svg" alt="SANAET one-page visual brief">
+    </section>
+    <section id="launch" class="panel">
+      <img src="assets/launch_funding_flow.svg" alt="SANAET launch funding and liquidity flow">
+    </section>
+    <section id="kol" class="panel">
+      <img src="assets/external_kol_flow.svg" alt="External contributor wallet flow">
+    </section>
+    <section id="claims" class="panel">
+      <img src="assets/claim_status_matrix.svg" alt="Claim status matrix">
+    </section>
+    <section id="market" class="panel">
+      <img src="assets/market_impact.svg" alt="Market impact chart">
+    </section>
+    <section id="timeline" class="panel">
+      <img src="assets/timeline.svg" alt="SANAET timeline">
+    </section>
+    <div class="links">
+      <a href="BRIEF.md">Brief</a>
+      <a href="VISUAL_SUMMARY.md">Visual summary</a>
+      <a href="VISUAL_SUMMARY.ja.md">Japanese visual summary</a>
+      <a href="EXTERNAL_KOL_WALLET_SCREEN.md">External KOL wallet screen</a>
+      <a href="EVIDENCE_TABLE.md">Evidence table</a>
+    </div>
+  </main>
+</body>
+</html>
