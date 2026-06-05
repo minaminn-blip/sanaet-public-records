@@ -12,6 +12,8 @@ This packet does not allege fraud, criminality, official authorization, or a pro
 
 - `BRIEF.md`: public-facing summary.
 - `EVIDENCE_TABLE.md`: key records, transactions, sources, and caveats.
+- `PUBLIC_CLAIMS_ARCHIVE.md`: public claims/reporting mapped against public records.
+- `MARKET_IMPACT.md`: saved market-impact snapshot from public APIs.
 - `OPEN_QUESTIONS.md`: questions for reporters, researchers, NoBorder, neu, Raydium, and regulators.
 - `SOURCES.md`: public URLs and transaction references.
 - `scripts/`: small standard-library scripts for reproducing public market/pool checks.
