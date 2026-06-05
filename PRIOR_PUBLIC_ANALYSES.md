@@ -14,7 +14,7 @@ The stronger accountability question is:
 
 | Source | Date | What it contributes | Caveat |
 | --- | --- | --- | --- |
-| Ken Matsui / neu X post, referenced by media and Note article | 2026-03-03 | Reportedly denied sales from operator-managed wallets and published wallet categories including `①ディストリビューターウォレット` and `②派生ウォレット`. | The direct X page may not be viewable without X access; this packet relies on quoted captures in secondary sources unless the original post is archived. |
+| Ken Matsui / neu X post, referenced by media and Note article | 2026-03-03 | Reportedly denied sales from operator-managed wallets and published wallet categories including `①ディストリビューターウォレット` and `②派生ウォレット`. | Follow-up searches did not find an independently accessible primary copy of the full X post or full wallet list. This packet therefore relies on quoted captures in secondary sources unless the original post is archived. |
 | gamefi.town timeline | 2026-03-14 | Reproduces the Matsui statement that operator-managed wallets did not sell and that wallet lists were published. It explicitly shows `75Tp...` as the distributor wallet and summarizes the categories. | It does not reproduce the full derived-wallet list in the visible text reviewed. |
 | Note: `サナエトークンを追跡してみた` | 2026-03-03 | States that `7WFJ...` appeared at the end of the SANAET team's published `②派生ウォレット` list, and notes `CNw...` funded it with `800 SOL`. | The author appears to misinterpret Raydium liquidity-add transactions as market sells/cash-outs. This packet corrects that interpretation. |
 | Qiita: `SANAE TOKEN（Solana）のオンチェーン分析` | 2026-03-03 | Lists `7WFJ...` among top holders at `18,696,989` SANAET after initial distribution/liquidity activity. | It classifies `7WFJ...` as a general holder in the visible table, not as the later-confirmed pool creator. |
@@ -41,6 +41,26 @@ This packet's on-chain review interprets those transactions differently:
 So the better formulation is:
 
 > Prior public analysts correctly flagged `7WFJ...` as a relevant operator/derived wallet, but some appear to have misclassified liquidity creation as selling. The corrected chain interpretation makes the wallet more important, not less: it was the launch operations wallet that made SANAET tradeable and then locked the resulting liquidity.
+
+## Source-Confidence Update
+
+A follow-up public-web search looked for:
+
+- the original X status ID `2028767839210053633`;
+- exact phrase matches from the reported Matsui post;
+- archive.org / archive.today / web.archive.org captures;
+- `neu_ken_matsui` plus `7WFJ...`;
+- exact wallet-pair matches for `75Tp...` and `7WFJ...`.
+
+Result:
+
+- Primary source: not found in this pass.
+- Full derived-wallet list: not found in this pass.
+- Secondary support: found in the Note article, gamefi.town timeline, and Togetter/community analysis.
+
+Publication implication:
+
+> Treat the Matsui wallet-list claim as a sourced secondary-source lead unless the original X post, screenshot, archive, or full wallet-list capture is obtained.
 
 ## Publication-Safe Finding
 
