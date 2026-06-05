@@ -42,5 +42,5 @@
 1. Which category `③` external contributor wallets sold SANAET, and when?
 2. How much did each external KOL wallet receive, sell, and retain?
 3. Were any external KOL wallets funded by common sources or linked to project operators?
-4. Did the referenced `huni_crypto` statement identify the wallet and explain the trades?
+4. Did the two `huni_crypto`-identified wallets, `3fh5...` and `7Ce...`, sell materially, and what was their approximate realized profit/loss?
 5. Did compensation or verification materials address unlocked external KOL allocations?

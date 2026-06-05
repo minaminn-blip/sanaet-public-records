@@ -49,6 +49,13 @@ However, the March 21 statement also opens follow-up questions:
 4. Did compensation/verification materials explain the distinction between operator wallets and unlocked external KOL allocations?
 5. Did the verification process address whether external KOL selling affected retail buyers?
 
+The referenced `huni_crypto` statement identifies two external KOL wallets:
+
+- `3fh5ZHsXfWukY3pimVJhBhrfPmYKpt2PS7LhQKJu2CQn`
+- `7CeAJRrQe6c86JFesiesnE9edwGwtepS99kdNDetj9tA`
+
+Both appear in Matsui's category `③外部のウォレット` list.
+
 ## Publication-Safe Framing
 
 Use:
@@ -60,4 +67,3 @@ Avoid:
 > Matsui admitted insiders dumped.
 
 The statement denies operator-side profit and frames the relevant wallets as external KOL allocations.
-
