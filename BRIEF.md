@@ -11,6 +11,7 @@ Public on-chain records show a more organized launch than a casual meme coin:
 - SANAET was launched on Solana with `1,000,000,000` tokens.
 - Mint and freeze authority were renounced.
 - A dedicated launch operations wallet, `7WFJ9jvNbejgzrsK2BKpaBAy6XDFCXKNmeFRgLKqATNw`, received `100,000,000` SANAET.
+- A manually captured March 3 X post by Ken Matsui / neu lists `7WFJ...` under derived wallets moved from the distributor.
 - That same wallet received about `800 SOL` through a route that included a public Solscan-labeled Bybit wallet and an intermediate wallet.
 - `7WFJ...` created the Raydium SANAET/SOL market by supplying `80,000,000` SANAET and `640 wSOL`, then adding more liquidity.
 - The resulting Raydium LP tokens were transferred to Raydium's CPMM LP-lock authority.

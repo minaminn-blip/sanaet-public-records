@@ -14,6 +14,7 @@ This packet does not allege fraud, criminality, official authorization, or a pro
 - `EVIDENCE_TABLE.md`: key records, transactions, sources, and caveats.
 - `PUBLIC_CLAIMS_ARCHIVE.md`: public claims/reporting mapped against public records.
 - `PRIOR_PUBLIC_ANALYSES.md`: earlier public wallet analyses and the corrected interpretation of `7WFJ...`.
+- `MATSUI_WALLET_LIST_CAPTURE.md`: summary of the manually verified Matsui X wallet-list capture.
 - `MARKET_IMPACT.md`: saved market-impact snapshot from public APIs.
 - `OPEN_QUESTIONS.md`: questions for reporters, researchers, NoBorder, neu, Raydium, and regulators.
 - `SOURCES.md`: public URLs and transaction references.

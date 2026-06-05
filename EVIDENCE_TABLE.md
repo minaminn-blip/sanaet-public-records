@@ -47,4 +47,4 @@
 | Item | Evidence | Caveat |
 | --- | --- | --- |
 | `7WFJ...` was publicly flagged before this packet. | March 2026 public commentary and community analysis identified `7WFJ...` as receiving `100M` SANAET and appearing in SANAET-related wallet lists. | Some early analyses appear to have misclassified Raydium liquidity-add transactions as cash-out sales. |
-| Ken Matsui / neu reportedly published operator wallet categories. | Media and Note captures quote a March 3 X post denying operator-wallet sales and referring to distributor and derived-wallet lists. | The original X post should be archived or screenshotted if possible before publication. |
+| Ken Matsui / neu published operator wallet categories. | Manual capture of the original March 3 X post shows `75Tp...` under distributor wallet and `7WFJ...` under derived wallets moved from the distributor. | Preserve the PDF/screenshot because X availability can change. |
