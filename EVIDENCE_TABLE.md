@@ -41,3 +41,10 @@
 | CPMM creator fees were disabled. | Pool-state decode returned `enable_creator_fee: false` and `creator_fees_token_0/1: 0`. | Refresh before publication. |
 | The May 27 action was not a protocol burn. | Parsed instruction was transfer to an incinerator-owned token account; mint supply did not decrease. | It is still burn-like because the owner address is intended to be inaccessible. |
 | The compensation price was plausible. | Minute-OHLCV estimates were `$0.0132309` to `$0.0132544` vs reported `$0.01331`. | Exact VWAP requires trade-level data. |
+
+## Prior Public Flagging
+
+| Item | Evidence | Caveat |
+| --- | --- | --- |
+| `7WFJ...` was publicly flagged before this packet. | March 2026 public commentary and community analysis identified `7WFJ...` as receiving `100M` SANAET and appearing in SANAET-related wallet lists. | Some early analyses appear to have misclassified Raydium liquidity-add transactions as cash-out sales. |
+| Ken Matsui / neu reportedly published operator wallet categories. | Media and Note captures quote a March 3 X post denying operator-wallet sales and referring to distributor and derived-wallet lists. | The original X post should be archived or screenshotted if possible before publication. |
