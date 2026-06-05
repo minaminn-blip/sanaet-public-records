@@ -1,0 +1,29 @@
+# SANAET Public Records Packet
+
+This repository summarizes public on-chain records, public market data, and public reporting related to the SANAET token.
+
+The core finding is narrow:
+
+> SANAET was not just a symbolic political meme coin. Public records show that it had organized launch infrastructure, real DEX liquidity, locked Raydium LP, a burned Raydium Fee Key, disabled Raydium CPMM creator fees, later reserve consolidation, and a large incinerator transfer. Public compensation and verification were promised, but this packet did not find a public verification report addressing those on-chain operational facts.
+
+This packet does not allege fraud, criminality, official authorization, or a proven coverup. It is a source-backed set of facts and open questions.
+
+## Files
+
+- `BRIEF.md`: public-facing summary.
+- `EVIDENCE_TABLE.md`: key records, transactions, sources, and caveats.
+- `OPEN_QUESTIONS.md`: questions for reporters, researchers, NoBorder, neu, Raydium, and regulators.
+- `SOURCES.md`: public URLs and transaction references.
+- `scripts/`: small standard-library scripts for reproducing public market/pool checks.
+
+## Reproduction
+
+The scripts use public APIs and require no API keys:
+
+```bash
+python3 scripts/decode_raydium_cpmm_pool.py
+python3 scripts/fetch_market_impact.py
+python3 scripts/estimate_compensation_vwap.py
+```
+
+Outputs are point-in-time and should be refreshed before publication.
