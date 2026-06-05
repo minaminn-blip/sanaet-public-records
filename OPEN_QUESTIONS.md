@@ -36,3 +36,11 @@
 2. How many wallets held SANAET at the reported compensation snapshot times?
 3. Were early trades mostly retail, bots, routers, or coordinated wallets?
 4. Did any project-adjacent wallet trade profitably around public statements?
+
+## External KOL Wallets
+
+1. Which category `③` external contributor wallets sold SANAET, and when?
+2. How much did each external KOL wallet receive, sell, and retain?
+3. Were any external KOL wallets funded by common sources or linked to project operators?
+4. Did the referenced `huni_crypto` statement identify the wallet and explain the trades?
+5. Did compensation or verification materials address unlocked external KOL allocations?

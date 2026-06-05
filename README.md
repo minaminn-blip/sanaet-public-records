@@ -15,6 +15,7 @@ This packet does not allege fraud, criminality, official authorization, or a pro
 - `PUBLIC_CLAIMS_ARCHIVE.md`: public claims/reporting mapped against public records.
 - `PRIOR_PUBLIC_ANALYSES.md`: earlier public wallet analyses and the corrected interpretation of `7WFJ...`.
 - `MATSUI_WALLET_LIST_CAPTURE.md`: summary of the manually verified Matsui X wallet-list capture.
+- `MATSUI_MAR21_STATEMENT.md`: summary of Matsui's later statement about neu's role and external KOL wallets.
 - `MARKET_IMPACT.md`: saved market-impact snapshot from public APIs.
 - `OPEN_QUESTIONS.md`: questions for reporters, researchers, NoBorder, neu, Raydium, and regulators.
 - `SOURCES.md`: public URLs and transaction references.
